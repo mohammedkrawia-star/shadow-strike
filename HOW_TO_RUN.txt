@@ -1,0 +1,10 @@
+Shadow Strike Ultimate - OMEGA V23 (HTML5 build)
+
+index.html does NOT work by double-click. It needs a local web server:
+
+Windows:  double-click run_local_server.bat  (needs Python installed)
+Manual:   python -m http.server 8000   then open http://localhost:8000
+
+Phone on the same Wi-Fi: open http://<PC IP address>:8000
+
+طريقة التشغيل: دبل كليك على run_local_server.bat (لازم Python متثبت) وبعدين افتح http://localhost:8000
